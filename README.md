@@ -11,10 +11,5 @@ just a light browser made with rust
 - A blue Update button appears next to ⋮ when a new version is ready.
 - In Arabic, the address bar keeps the same layout as in English.
 - Version numbers read in the right order inside Arabic text.
-
-### ما الجديد في 0.03 Alpha
-- أصبح TZ يحدّث نفسه: يبحث عن إصدارات جديدة كل بضع ساعات، ويجهّزها في الخلفية، ثم يثبّتها عند إعادة تشغيله (الإعدادات ← لمحة عن TZ).
-- يظهر زر «تحديث» الأزرق بجانب ⋮ عندما يكون إصدار جديد جاهزًا.
-- في الواجهة العربية، أصبح شريط العنوان بنفس ترتيب الواجهة الإنجليزية.
-- أرقام الإصدارات تظهر بالترتيب الصحيح داخل النص العربي.
+.
 <!-- /tz-download -->
