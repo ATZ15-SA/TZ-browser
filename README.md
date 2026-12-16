@@ -11,10 +11,4 @@ just a light browser made with rust
 - Customize TZ (button on the New Tab page): light or dark mode, 12 theme colors or your own, and a background picture.
 - Theme colors don't slow TZ down. A background picture uses about 10 MB of memory, only while a New Tab page shows it.
 - In Arabic, English shortcut names are no longer cut off at the start.
-
-### ما الجديد في 0.04 Alpha
-- أصبحت اختصارات صفحة علامة التبويب الجديدة مثل Chrome: أضِفها وعدّلها واحذفها (مع التراجع)، ورتّبها بالسحب، واختر بين «اختصاراتي» و«المواقع الأكثر زيارة».
-- زر «تخصيص TZ» في صفحة علامة التبويب الجديدة: الوضع الفاتح أو الداكن، و12 لونًا للمظهر أو لونك الخاص، وصورة خلفية.
-- ألوان المظهر لا تبطئ TZ. صورة الخلفية تستهلك نحو 10 ميغابايت من الذاكرة، فقط أثناء عرض صفحة علامة التبويب الجديدة.
-- في الواجهة العربية، لم تعد أسماء الاختصارات الإنجليزية تُقص من بدايتها.
 <!-- /tz-download -->
