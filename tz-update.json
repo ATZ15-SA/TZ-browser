@@ -1,19 +1,21 @@
 {
-  "version": "0.0.4-alpha",
-  "label": "0.04 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/df3fb2c6fe5a24fb109d81c7935d99719a30dd0a/TZ.exe",
-  "size": 6706176,
-  "sha256": "a32759e81ed85dbb494e5b88f04f2e58af724c96e7f64efc863f2ffcc543131e",
+  "version": "0.0.5-alpha",
+  "label": "0.05 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/6b490f9e81ef3a409a3e963d050f9deac422c60c/TZ.exe",
+  "size": 6811136,
+  "sha256": "f7d712f687467f3d497045af13995dd3ea79ee91c301ec39df242d2d8884802b",
   "notes": [
-    "New Tab shortcuts work like Chrome's: add, edit and remove them (with Undo), drag them into order, and choose My shortcuts or Most visited sites.",
-    "Customize TZ (button on the New Tab page): light or dark mode, 12 theme colors or your own, and a background picture.",
-    "Theme colors don't slow TZ down. A background picture uses about 10 MB of memory, only while a New Tab page shows it.",
-    "In Arabic, English shortcut names are no longer cut off at the start."
+    "A bookmarks bar like Chrome's: the Apps button, site icons (a bookmark without a name shows just its icon), » for the bookmarks that don't fit, and All Bookmarks on the right. In Arabic it keeps this layout, like the toolbar.",
+    "The star opens a \"Bookmark added\" bubble to rename the bookmark, choose its folder or remove it. Right-click the bar to edit or delete bookmarks, add pages and folders, or hide the Apps button.",
+    "Drag bookmarks to reorder them or drop them on a folder. Drag a link, or the site icon in the address bar, onto the bar to bookmark it.",
+    "Drag a tab out of the tab strip to give it its own window, and drop it on another window's tabs to put it back. Ctrl+N opens a new window, right-click a tab to move it to another window, and TZ reopens all your windows next time.",
+    "Importing from Chrome brings Chrome's site icons and puts its other bookmarks under All Bookmarks."
   ],
   "notes_ar": [
-    "أصبحت اختصارات صفحة علامة التبويب الجديدة مثل Chrome: أضِفها وعدّلها واحذفها (مع التراجع)، ورتّبها بالسحب، واختر بين «اختصاراتي» و«المواقع الأكثر زيارة».",
-    "زر «تخصيص TZ» في صفحة علامة التبويب الجديدة: الوضع الفاتح أو الداكن، و12 لونًا للمظهر أو لونك الخاص، وصورة خلفية.",
-    "ألوان المظهر لا تبطئ TZ. صورة الخلفية تستهلك نحو 10 ميغابايت من الذاكرة، فقط أثناء عرض صفحة علامة التبويب الجديدة.",
-    "في الواجهة العربية، لم تعد أسماء الاختصارات الإنجليزية تُقص من بدايتها."
+    "شريط إشارات مرجعية مثل Chrome: زر التطبيقات، وأيقونات المواقع (الإشارة التي بلا اسم تظهر كأيقونة فقط)، و» للإشارات التي لا تتسع، و«كل الإشارات المرجعية» على اليمين. وفي العربية يبقى بهذا الترتيب مثل شريط العنوان.",
+    "النجمة تفتح «تمت إضافة الإشارة المرجعية» لتغيير اسمها أو مجلدها أو إزالتها. انقر بزر الماوس الأيمن على الشريط لتعديل الإشارات أو حذفها، أو لإضافة صفحات ومجلدات، أو لإخفاء زر التطبيقات.",
+    "اسحب الإشارات المرجعية لترتيبها أو أفلتها على مجلد. واسحب رابطًا، أو أيقونة الموقع في شريط العنوان، إلى الشريط لإضافته.",
+    "اسحب علامة تبويب إلى خارج شريط علامات التبويب لتصبح في نافذة خاصة بها، وأفلتها على علامات تبويب نافذة أخرى لتعود إليها. Ctrl+N يفتح نافذة جديدة، والنقر بزر الماوس الأيمن على علامة التبويب ينقلها إلى نافذة أخرى، ويعيد TZ فتح كل نوافذك في المرة القادمة.",
+    "الاستيراد من Chrome يجلب أيقونات المواقع كما في Chrome، ويضع إشاراتك الأخرى تحت «كل الإشارات المرجعية»."
   ]
 }
