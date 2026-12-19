@@ -4,12 +4,11 @@ just a light browser made with rust
 <!-- tz-download -->
 ## Download
 
-**[TZ.exe](https://github.com/ATZ15-SA/TZ-browser/raw/main/TZ.exe)**: TZ 0.05 Alpha for Windows 10 and 11. Double-click it; there's nothing to install. TZ keeps itself up to date from this page (Settings → About TZ).
+**[TZ.exe](https://github.com/ATZ15-SA/TZ-browser/raw/main/TZ.exe)**: TZ 0.06 Alpha for Windows 10 and 11. Double-click it; there's nothing to install. TZ keeps itself up to date from this page (Settings → About TZ).
 
-### What's new in 0.05 Alpha
-- A bookmarks bar like Chrome's: the Apps button, site icons (a bookmark without a name shows just its icon), » for the bookmarks that don't fit, and All Bookmarks on the right. In Arabic it keeps this layout, like the toolbar.
-- The star opens a "Bookmark added" bubble to rename the bookmark, choose its folder or remove it. Right-click the bar to edit or delete bookmarks, add pages and folders, or hide the Apps button.
-- Drag bookmarks to reorder them or drop them on a folder. Drag a link, or the site icon in the address bar, onto the bar to bookmark it.
-- Drag a tab out of the tab strip to give it its own window, and drop it on another window's tabs to put it back. Ctrl+N opens a new window, right-click a tab to move it to another window, and TZ reopens all your windows next time.
-- Importing from Chrome brings Chrome's site icons and puts its other bookmarks under All Bookmarks.
+### What's new in 0.06 Alpha
+- Sync, like Brave's: start a sync chain in Settings, Sync, and type its 24-word sync code on your other computer. Your bookmarks, passwords and settings (and history, if you turn it on) then stay the same on all of them. Everything is encrypted with the code and travels through a folder that OneDrive, Google Drive or Dropbox keeps the same on each computer.
+- Downloads like Chrome's: a download button with a progress ring appears in the toolbar, and a bubble shows the file while it downloads and again when it's done. Open the file or its folder from there, or pause, resume, cancel or retry it.
+- A Downloads page (Ctrl+J) lists everything you downloaded, with search.
+- The address bar shows each site's icon in its suggestions and next to what you type, as in Chrome.
 <!-- /tz-download -->
