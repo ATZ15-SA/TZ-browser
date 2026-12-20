@@ -4,10 +4,9 @@ just a light browser made with rust
 <!-- tz-download -->
 ## Download
 
-**[TZ.exe](https://github.com/ATZ15-SA/TZ-browser/raw/main/TZ.exe)**: TZ 0.08 Alpha for Windows 10 and 11. Double-click it; there's nothing to install. TZ keeps itself up to date from this page (Settings → About TZ).
+**[TZ.exe](https://github.com/ATZ15-SA/TZ-browser/raw/main/TZ.exe)**: TZ 0.09 Alpha for Windows 10 and 11. Double-click it; there's nothing to install. TZ keeps itself up to date from this page (Settings → About TZ).
 
-### What's new in 0.08 Alpha
-- Fixed: restarting to update could open several windows with New Tab pages, and the tabs that were open didn't come back. The new version now opens once, with your windows and tabs.
-- Fixed: when an older TZ (0.06 or before) installs this update and starts it more than once, the extra copies close by themselves instead of opening windows.
-- Changed: a window that only had a New Tab page doesn't come back at the next start when other windows do.
+### What's new in 0.09 Alpha
+- New: Settings → On startup → "Ask whether to restore your tabs". TZ then opens with a New Tab page and a bar that offers the tabs from last time: click Restore to bring them back, or close the bar to start fresh. Opening and closing TZ without answering keeps them for next time.
+- Changed: when TZ opens without your tabs, its window opens where it was last time, at the same size.
 <!-- /tz-download -->

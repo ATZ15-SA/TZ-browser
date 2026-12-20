@@ -1,17 +1,15 @@
 {
-  "version": "0.0.8-alpha",
-  "label": "0.08 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/06f81a7fff74fff365d15a0407939902688cbb46/TZ.exe",
-  "size": 7282688,
-  "sha256": "bf75c94891f103055579a257fd1ffb012e4a2ac338a3ba09da6481a8d9ae4084",
+  "version": "0.0.9-alpha",
+  "label": "0.09 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/7b6e14f9369bd5d26f405c4efedda706127d1c99/TZ.exe",
+  "size": 7288320,
+  "sha256": "3e57ecc8d86b359e73b33642ecf7651bb0147d3cbbb93c5a24018a6f1b36ab3a",
   "notes": [
-    "Fixed: restarting to update could open several windows with New Tab pages, and the tabs that were open didn't come back. The new version now opens once, with your windows and tabs.",
-    "Fixed: when an older TZ (0.06 or before) installs this update and starts it more than once, the extra copies close by themselves instead of opening windows.",
-    "Changed: a window that only had a New Tab page doesn't come back at the next start when other windows do."
+    "New: Settings → On startup → \"Ask whether to restore your tabs\". TZ then opens with a New Tab page and a bar that offers the tabs from last time: click Restore to bring them back, or close the bar to start fresh. Opening and closing TZ without answering keeps them for next time.",
+    "Changed: when TZ opens without your tabs, its window opens where it was last time, at the same size."
   ],
   "notes_ar": [
-    "إصلاح: إعادة التشغيل للتحديث كانت قد تفتح عدة نوافذ فيها صفحة علامة تبويب جديدة، ولم تكن علامات التبويب المفتوحة تعود. الآن يُفتح الإصدار الجديد مرة واحدة، مع نوافذك وعلامات تبويبك.",
-    "إصلاح: عندما يثبّت إصدار أقدم من TZ (0.06 أو قبله) هذا التحديث ويشغّله أكثر من مرة، تُغلق النسخ الزائدة من تلقاء نفسها بدل أن تفتح نوافذ.",
-    "تغيير: النافذة التي لم يكن فيها إلا صفحة علامة تبويب جديدة لا تعود عند التشغيل التالي إذا كانت هناك نوافذ أخرى."
+    "جديد: الإعدادات ← عند بدء التشغيل ← «السؤال عن استعادة علامات التبويب». يفتح TZ عندها بصفحة علامة تبويب جديدة وشريط يعرض علامات التبويب من المرة الماضية: انقر «استعادة» لإعادتها، أو أغلق الشريط لتبدأ من جديد. وإذا فتحت TZ وأغلقته دون أن تجيب، تبقى محفوظة للمرة القادمة.",
+    "تغيير: عندما يفتح TZ بدون علامات تبويبك، تُفتح نافذته في مكانها وبحجمها كما كانت آخر مرة."
   ]
 }
