@@ -1,17 +1,17 @@
 {
-  "version": "0.0.11-alpha",
-  "label": "0.11 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/7373285b7612aa0ad0e480e001a6ea35cda37cb4/TZ.exe",
-  "size": 7293440,
-  "sha256": "e1b7be7419f8f2ef167a40ea2326e3cb3445d0087d3ca3fe7e214be020b6cbf9",
+  "version": "0.0.12-alpha",
+  "label": "0.12 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/1191f8e0d899209818c75d9934335e33b72b8b21/TZ.exe",
+  "size": 7308800,
+  "sha256": "73ea126639c16462fe70e964430d55f4608accf61f98d7a0fb198147c40ebb93",
   "notes": [
-    "Changed: dark mode is a plain dark grey: darker and sharper than 0.10, with no blue tint and brighter text, and lighter than before 0.10.",
-    "New: the tab strip, the toolbar and the bookmarks bar are 25% bigger. Settings → Appearance → Size of tabs and toolbar switches back to Normal.",
-    "Changed: on a new computer TZ starts with the home button and the bookmarks bar shown, and with On startup set to \"Ask whether to restore your tabs\"."
+    "New: downloads show each file's real icon, taken from Windows like in Chrome, in the downloads bubble and on the Downloads page. Finished downloads say \"15.8 MB • Done\".",
+    "Changed: smoother download animations. The progress rings fill smoothly, a spinner turns while the size isn't known, and when a download finishes the ring closes and the arrow drops into the tray. The bars on the Downloads page move smoothly too.",
+    "Changed: the tabs, toolbar and bookmarks bar are 10% bigger instead of 25%, and Settings → Appearance → Size of tabs and toolbar has five sizes: 90%, 100%, 110%, 125% and 150%."
   ],
   "notes_ar": [
-    "تغيير: الوضع الداكن أصبح رماديًا داكنًا عاديًا: أغمق وأوضح من 0.10، بلا لون أزرق ومع نص أفتح، وأفتح مما كان قبل 0.10.",
-    "جديد: شريط علامات التبويب وشريط الأدوات وشريط الإشارات المرجعية أصبحت أكبر بنسبة 25%. ويمكن إعادتها إلى الحجم العادي من الإعدادات ← المظهر ← حجم علامات التبويب وشريط الأدوات.",
-    "تغيير: على جهاز جديد يبدأ TZ وزر الصفحة الرئيسية وشريط الإشارات المرجعية ظاهران، و«عند بدء التشغيل» على «السؤال عن استعادة علامات التبويب»."
+    "جديد: تظهر لكل ملف يتم تنزيله أيقونته الحقيقية من Windows كما في Chrome، في فقاعة التنزيلات وفي صفحة التنزيلات. والتنزيلات المكتملة تظهر هكذا: «15.8 MB • تم».",
+    "تغيير: حركات التنزيل أصبحت أنعم. حلقات التقدّم تمتلئ بسلاسة، وتدور دائرة عندما يكون الحجم غير معروف، وعند انتهاء التنزيل تكتمل الحلقة ويسقط السهم في الصندوق. وأشرطة صفحة التنزيلات تتحرك بسلاسة أيضًا.",
+    "تغيير: علامات التبويب وشريط الأدوات وشريط الإشارات المرجعية أصبحت أكبر بنسبة 10% بدلًا من 25%، وفي الإعدادات ← المظهر ← حجم علامات التبويب وشريط الأدوات خمسة أحجام: 90% و100% و110% و125% و150%."
   ]
 }
