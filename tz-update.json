@@ -1,19 +1,19 @@
 {
-  "version": "0.0.6-alpha",
-  "label": "0.06 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/4e8c49cb4c2164a015e61a3ad396c8fe7002fcd8/TZ.exe",
-  "size": 7263744,
-  "sha256": "bfeb008a30aeeb3b98e385e2b483a78209e4931a26b08e6f15322b541ea4c6f9",
+  "version": "0.0.7-alpha",
+  "label": "0.07 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/7e47a611f94fac2ba009f0be45bcfb9c97ab928c/TZ.exe",
+  "size": 7282176,
+  "sha256": "3b881039463f831404a8bf85ac6147860dc6d5e815f7c700fe1a2b33a17fc776",
   "notes": [
-    "Sync, like Brave's: start a sync chain in Settings, Sync, and type its 24-word sync code on your other computer. Your bookmarks, passwords and settings (and history, if you turn it on) then stay the same on all of them. Everything is encrypted with the code and travels through a folder that OneDrive, Google Drive or Dropbox keeps the same on each computer.",
-    "Downloads like Chrome's: a download button with a progress ring appears in the toolbar, and a bubble shows the file while it downloads and again when it's done. Open the file or its folder from there, or pause, resume, cancel or retry it.",
-    "A Downloads page (Ctrl+J) lists everything you downloaded, with search.",
-    "The address bar shows each site's icon in its suggestions and next to what you type, as in Chrome."
+    "Pulling a tab out of the tab strip is smooth now, like Chrome: its new window appears at once under the mouse, and Windows itself moves it with the mouse (it snaps to the screen edges too). The tab leaves the old window straight away, and the other tabs slide over to close the gap.",
+    "Dragging a tab onto another window's tabs shows a preview of the tab where it will land, and the tabs there slide aside for it. Reordering tabs is smoother, and tabs no longer jump back while you drag them when a page is loading.",
+    "TZ starts faster: the window shows right away while the page engine starts, the window you used last opens first, and your other windows come back behind it. Closing TZ is instant, so opening it again right after doesn't wait.",
+    "Tabs that open in the background or in another window no longer take the keyboard away from the page you're typing in."
   ],
   "notes_ar": [
-    "مزامنة مثل Brave: ابدأ سلسلة مزامنة من الإعدادات ثم المزامنة، واكتب رمز المزامنة المكوّن من 24 كلمة على جهازك الآخر. بعدها تبقى إشاراتك المرجعية وكلمات المرور والإعدادات (والسجل إن فعّلته) متطابقة على كل أجهزتك. كل شيء مشفّر بالرمز، وينتقل عبر مجلد يُبقيه OneDrive أو Google Drive أو Dropbox متطابقًا على كل جهاز.",
-    "تنزيلات مثل Chrome: يظهر في شريط الأدوات زر تنزيل بحلقة تقدّم، وتعرض فقاعة الملف أثناء تنزيله ومرة أخرى عند اكتماله. افتح الملف أو مجلده من هناك، أو أوقفه مؤقتًا أو استأنفه أو ألغه أو أعد المحاولة.",
-    "صفحة التنزيلات (Ctrl+J) تعرض كل ما نزّلته، مع البحث.",
-    "يعرض شريط العنوان أيقونة كل موقع في الاقتراحات وبجانب ما تكتبه، كما في Chrome."
+    "سحب علامة تبويب خارج الشريط أصبح سلسًا مثل Chrome: تظهر نافذتها الجديدة فورًا تحت الماوس، ويحرّكها Windows نفسه مع الماوس (وتلتصق بحواف الشاشة أيضًا). تخرج علامة التبويب من النافذة القديمة على الفور، وتنزلق علامات التبويب الأخرى لتملأ مكانها.",
+    "عند سحب علامة تبويب إلى علامات تبويب نافذة أخرى تظهر معاينة لها في المكان الذي ستستقر فيه، وتنزاح علامات التبويب هناك لتفسح لها. ترتيب علامات التبويب أصبح أنعم، ولم تعد ترجع إلى أماكنها أثناء السحب عندما تكون صفحة قيد التحميل.",
+    "يبدأ TZ أسرع: تظهر النافذة فورًا بينما يبدأ محرك الصفحات، وتُفتح النافذة التي استخدمتها آخر مرة أولًا، ثم تعود نوافذك الأخرى خلفها. وإغلاق TZ أصبح فوريًا، فلا تنتظر عند فتحه مرة أخرى مباشرة.",
+    "علامات التبويب التي تُفتح في الخلفية أو في نافذة أخرى لم تعد تأخذ لوحة المفاتيح من الصفحة التي تكتب فيها."
   ]
 }
