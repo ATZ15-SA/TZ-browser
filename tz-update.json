@@ -1,19 +1,17 @@
 {
-  "version": "0.0.7-alpha",
-  "label": "0.07 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/7e47a611f94fac2ba009f0be45bcfb9c97ab928c/TZ.exe",
-  "size": 7282176,
-  "sha256": "3b881039463f831404a8bf85ac6147860dc6d5e815f7c700fe1a2b33a17fc776",
+  "version": "0.0.8-alpha",
+  "label": "0.08 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/06f81a7fff74fff365d15a0407939902688cbb46/TZ.exe",
+  "size": 7282688,
+  "sha256": "bf75c94891f103055579a257fd1ffb012e4a2ac338a3ba09da6481a8d9ae4084",
   "notes": [
-    "Pulling a tab out of the tab strip is smooth now, like Chrome: its new window appears at once under the mouse, and Windows itself moves it with the mouse (it snaps to the screen edges too). The tab leaves the old window straight away, and the other tabs slide over to close the gap.",
-    "Dragging a tab onto another window's tabs shows a preview of the tab where it will land, and the tabs there slide aside for it. Reordering tabs is smoother, and tabs no longer jump back while you drag them when a page is loading.",
-    "TZ starts faster: the window shows right away while the page engine starts, the window you used last opens first, and your other windows come back behind it. Closing TZ is instant, so opening it again right after doesn't wait.",
-    "Tabs that open in the background or in another window no longer take the keyboard away from the page you're typing in."
+    "Fixed: restarting to update could open several windows with New Tab pages, and the tabs that were open didn't come back. The new version now opens once, with your windows and tabs.",
+    "Fixed: when an older TZ (0.06 or before) installs this update and starts it more than once, the extra copies close by themselves instead of opening windows.",
+    "Changed: a window that only had a New Tab page doesn't come back at the next start when other windows do."
   ],
   "notes_ar": [
-    "سحب علامة تبويب خارج الشريط أصبح سلسًا مثل Chrome: تظهر نافذتها الجديدة فورًا تحت الماوس، ويحرّكها Windows نفسه مع الماوس (وتلتصق بحواف الشاشة أيضًا). تخرج علامة التبويب من النافذة القديمة على الفور، وتنزلق علامات التبويب الأخرى لتملأ مكانها.",
-    "عند سحب علامة تبويب إلى علامات تبويب نافذة أخرى تظهر معاينة لها في المكان الذي ستستقر فيه، وتنزاح علامات التبويب هناك لتفسح لها. ترتيب علامات التبويب أصبح أنعم، ولم تعد ترجع إلى أماكنها أثناء السحب عندما تكون صفحة قيد التحميل.",
-    "يبدأ TZ أسرع: تظهر النافذة فورًا بينما يبدأ محرك الصفحات، وتُفتح النافذة التي استخدمتها آخر مرة أولًا، ثم تعود نوافذك الأخرى خلفها. وإغلاق TZ أصبح فوريًا، فلا تنتظر عند فتحه مرة أخرى مباشرة.",
-    "علامات التبويب التي تُفتح في الخلفية أو في نافذة أخرى لم تعد تأخذ لوحة المفاتيح من الصفحة التي تكتب فيها."
+    "إصلاح: إعادة التشغيل للتحديث كانت قد تفتح عدة نوافذ فيها صفحة علامة تبويب جديدة، ولم تكن علامات التبويب المفتوحة تعود. الآن يُفتح الإصدار الجديد مرة واحدة، مع نوافذك وعلامات تبويبك.",
+    "إصلاح: عندما يثبّت إصدار أقدم من TZ (0.06 أو قبله) هذا التحديث ويشغّله أكثر من مرة، تُغلق النسخ الزائدة من تلقاء نفسها بدل أن تفتح نوافذ.",
+    "تغيير: النافذة التي لم يكن فيها إلا صفحة علامة تبويب جديدة لا تعود عند التشغيل التالي إذا كانت هناك نوافذ أخرى."
   ]
 }
