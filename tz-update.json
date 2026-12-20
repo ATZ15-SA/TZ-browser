@@ -1,15 +1,13 @@
 {
-  "version": "0.0.9-alpha",
-  "label": "0.09 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/7b6e14f9369bd5d26f405c4efedda706127d1c99/TZ.exe",
+  "version": "0.0.10-alpha",
+  "label": "0.10 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/be59f4bb212a4f64ba061996dbc08f8a94eb6b6b/TZ.exe",
   "size": 7288320,
-  "sha256": "3e57ecc8d86b359e73b33642ecf7651bb0147d3cbbb93c5a24018a6f1b36ab3a",
+  "sha256": "3b7c9775f25a299a185eb3e0cb8212a75ef87be1831ba4eb9809bdda5a3d9c1e",
   "notes": [
-    "New: Settings → On startup → \"Ask whether to restore your tabs\". TZ then opens with a New Tab page and a bar that offers the tabs from last time: click Restore to bring them back, or close the bar to start fresh. Opening and closing TZ without answering keeps them for next time.",
-    "Changed: when TZ opens without your tabs, its window opens where it was last time, at the same size."
+    "Changed: dark mode is lighter and softer. The tab strip, the address bar and TZ's own pages are a slate grey (#36383f) instead of near-black, and the toolbar is a step lighter. Theme colors in dark mode are lighter the same way."
   ],
   "notes_ar": [
-    "جديد: الإعدادات ← عند بدء التشغيل ← «السؤال عن استعادة علامات التبويب». يفتح TZ عندها بصفحة علامة تبويب جديدة وشريط يعرض علامات التبويب من المرة الماضية: انقر «استعادة» لإعادتها، أو أغلق الشريط لتبدأ من جديد. وإذا فتحت TZ وأغلقته دون أن تجيب، تبقى محفوظة للمرة القادمة.",
-    "تغيير: عندما يفتح TZ بدون علامات تبويبك، تُفتح نافذته في مكانها وبحجمها كما كانت آخر مرة."
+    "تغيير: الوضع الداكن أصبح أفتح وأنعم. شريط علامات التبويب وشريط العناوين وصفحات TZ أصبحت رمادية (#36383f) بدلًا من الأسود تقريبًا، وشريط الأدوات أفتح منها بدرجة. وألوان السمات في الوضع الداكن أصبحت أفتح بالطريقة نفسها."
   ]
 }
