@@ -1,13 +1,17 @@
 {
-  "version": "0.0.10-alpha",
-  "label": "0.10 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/be59f4bb212a4f64ba061996dbc08f8a94eb6b6b/TZ.exe",
-  "size": 7288320,
-  "sha256": "3b7c9775f25a299a185eb3e0cb8212a75ef87be1831ba4eb9809bdda5a3d9c1e",
+  "version": "0.0.11-alpha",
+  "label": "0.11 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/7373285b7612aa0ad0e480e001a6ea35cda37cb4/TZ.exe",
+  "size": 7293440,
+  "sha256": "e1b7be7419f8f2ef167a40ea2326e3cb3445d0087d3ca3fe7e214be020b6cbf9",
   "notes": [
-    "Changed: dark mode is lighter and softer. The tab strip, the address bar and TZ's own pages are a slate grey (#36383f) instead of near-black, and the toolbar is a step lighter. Theme colors in dark mode are lighter the same way."
+    "Changed: dark mode is a plain dark grey: darker and sharper than 0.10, with no blue tint and brighter text, and lighter than before 0.10.",
+    "New: the tab strip, the toolbar and the bookmarks bar are 25% bigger. Settings → Appearance → Size of tabs and toolbar switches back to Normal.",
+    "Changed: on a new computer TZ starts with the home button and the bookmarks bar shown, and with On startup set to \"Ask whether to restore your tabs\"."
   ],
   "notes_ar": [
-    "تغيير: الوضع الداكن أصبح أفتح وأنعم. شريط علامات التبويب وشريط العناوين وصفحات TZ أصبحت رمادية (#36383f) بدلًا من الأسود تقريبًا، وشريط الأدوات أفتح منها بدرجة. وألوان السمات في الوضع الداكن أصبحت أفتح بالطريقة نفسها."
+    "تغيير: الوضع الداكن أصبح رماديًا داكنًا عاديًا: أغمق وأوضح من 0.10، بلا لون أزرق ومع نص أفتح، وأفتح مما كان قبل 0.10.",
+    "جديد: شريط علامات التبويب وشريط الأدوات وشريط الإشارات المرجعية أصبحت أكبر بنسبة 25%. ويمكن إعادتها إلى الحجم العادي من الإعدادات ← المظهر ← حجم علامات التبويب وشريط الأدوات.",
+    "تغيير: على جهاز جديد يبدأ TZ وزر الصفحة الرئيسية وشريط الإشارات المرجعية ظاهران، و«عند بدء التشغيل» على «السؤال عن استعادة علامات التبويب»."
   ]
 }
