@@ -1,17 +1,19 @@
 {
-  "version": "0.0.13-alpha",
-  "label": "0.13 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/3ae83d052e08a3a0f9caee433556f29a65633529/TZ.exe",
-  "size": 7333376,
-  "sha256": "6c80aaec5cb0846ebf4648571dc6c2072c24cd092453a75dc90472548d42f57f",
+  "version": "0.0.14-alpha",
+  "label": "0.14 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/bdc847bde0cee445fac47bf8fccd0f453d8920c9/TZ.exe",
+  "size": 7387648,
+  "sha256": "d5bda61aba2253b0b4077d0b36031e862d5fcb6b49628b674ec9700d93602a67",
   "notes": [
-    "Faster with many tabs: tabs opened in the background get their page one at a time, so opening lots of tabs doesn't freeze TZ, and the tab strip scrolls (mouse wheel) when the tabs don't fit, instead of running under the window buttons.",
-    "Smoother overall: the ad blocker no longer checks pictures, fonts and video one by one on the browser's main thread (most of a page's requests), saving happens in the background and only for what changed, and the toolbar redraws less often while pages load.",
-    "Switching between tabs is quicker: a tab gives back its memory only after two minutes in the background, not the moment you leave it."
+    "YouTube videos play again. TZ was failing YouTube's ad-blocker checks (it blocked a small test file, clicked Skip by script, and removed the ads that play before a video), so YouTube refused to send the video (\"Something went wrong\"). Now the test file gets a harmless stand-in, TZ never clicks Skip or speeds ads up, and an ad that slips through is only muted.",
+    "If a YouTube video still fails, TZ steps back and plays it again from where it was: first it leaves YouTube's player data alone (ads play, muted), then it leaves YouTube alone in that tab. The step that worked is kept for 3 hours.",
+    "TZ never blocks the YouTube video itself any more: one filter-list rule would have stopped every YouTube video from mid-January.",
+    "Fewer sites notice the ad blocker: where the lists ask for it, blocked files get harmless stand-ins. A tab playing music in the background keeps its memory."
   ],
   "notes_ar": [
-    "أسرع مع علامات تبويب كثيرة: علامات التبويب التي تُفتح في الخلفية تحصل على صفحتها واحدة تلو الأخرى، فلا يتجمّد TZ عند فتح علامات تبويب كثيرة، وشريط علامات التبويب يتمرّر (بعجلة الماوس) عندما لا تتسع العلامات، بدل أن تمتد تحت أزرار النافذة.",
-    "أنعم بشكل عام: مانع الإعلانات لم يعد يفحص الصور والخطوط والفيديو واحدًا واحدًا على الخيط الرئيسي للمتصفح (وهي معظم طلبات الصفحة)، والحفظ يتم في الخلفية ولما تغيّر فقط، وشريط الأدوات يُعاد رسمه بعدد أقل من المرات أثناء تحميل الصفحات.",
-    "التنقل بين علامات التبويب أسرع: علامة التبويب تُرجع ذاكرتها بعد دقيقتين في الخلفية فقط، لا لحظة مغادرتها."
+    "فيديوهات يوتيوب تعمل مجددًا. كان TZ يفشل في فحوصات يوتيوب لمانعات الإعلانات (كان يحجب ملف اختبار صغيرًا، ويضغط «تخطي» عبر سكربت، ويحذف الإعلانات التي تظهر قبل الفيديو)، فيرفض يوتيوب إرسال الفيديو («حدث خطأ ما»). الآن يحصل ملف الاختبار على بديل غير ضار، ولا يضغط TZ أبدًا على «تخطي» ولا يسرّع الإعلانات، والإعلان الذي يفلت يُكتم صوته فقط.",
+    "إذا فشل فيديو على يوتيوب رغم ذلك، يتراجع TZ خطوة ويشغّله مجددًا من حيث توقف: أولًا يترك بيانات مشغّل يوتيوب كما هي (تظهر الإعلانات مكتومة الصوت)، ثم يترك يوتيوب تمامًا في علامة التبويب تلك. والخطوة التي نجحت تبقى لمدة 3 ساعات.",
+    "لم يعد TZ يحجب فيديو يوتيوب نفسه أبدًا: كانت قاعدة في قوائم الفلترة ستوقف كل فيديوهات يوتيوب ابتداءً من منتصف يناير.",
+    "مواقع أقل تلاحظ مانع الإعلانات: حين تطلب القوائم ذلك، تحصل الملفات المحجوبة على بدائل غير ضارة. وعلامة التبويب التي تشغّل موسيقى في الخلفية تحتفظ بذاكرتها."
   ]
 }
