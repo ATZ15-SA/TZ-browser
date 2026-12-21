@@ -1,13 +1,19 @@
 {
-  "version": "0.0.15-alpha",
-  "label": "0.15 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/afe9e2098db37882a2d9f482a88d96c64cec1698/TZ.exe",
-  "size": 7387136,
-  "sha256": "57b2d91a7800ed4fdeb210a16d2a77d4e8d5ba424ab1fe7b59d08d2f2449fe29",
+  "version": "0.0.16-alpha",
+  "label": "0.16 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/37480e9345fe720940af8cead0cc21a371754ea0/TZ.exe",
+  "size": 7402496,
+  "sha256": "f59e1909bbf22fbdb3da74c98288d7ec751c2d2428bc8c12f721194596497828",
   "notes": [
-    "Fixed: after an update (and sometimes when another app opened a link in TZ), TZ \"pressed\" the Alt key, so programs that listen for keys everywhere reacted to it, like Discord deafening or muting you. TZ now brings its windows to the front without pressing any key; when Windows doesn't allow it (you're busy in another app), TZ's taskbar button flashes instead, as with Chrome."
+    "Smoother with many tabs: the tab strip measured and moved its tabs one at a time, laying itself out again for each one. It now does it in one go, so drawing and sliding tabs stays quick with dozens of tabs.",
+    "Moving tabs along the strip no longer holds TZ up: the window that makes pulling a tab out instant is made only when you pull a tab down out of the strip.",
+    "Clicking a tab that hasn't loaded shows it at once, and background tabs load in the pauses between your clicks. The 10 tabs you used last keep their memory, so switching between them is instant.",
+    "New: perf.log in TZ's profile folder notes what made TZ slow, so slowness on your PC can be looked into."
   ],
   "notes_ar": [
-    "إصلاح: بعد التحديث (وأحيانًا عندما يفتح تطبيق آخر رابطًا في TZ) كان TZ «يضغط» زر Alt، فتتفاعل معه البرامج التي تلتقط الأزرار في كل مكان، مثل Discord الذي يكتم الصوت أو الميكروفون. الآن يُظهر TZ نوافذه في المقدمة دون الضغط على أي زر، وعندما لا يسمح Windows بذلك (لأنك تستخدم تطبيقًا آخر) يومض زر TZ في شريط المهام بدلًا من ذلك، كما في Chrome."
+    "أكثر سلاسة مع التبويبات الكثيرة: كان شريط التبويبات يقيس تبويباته ويحرّكها واحدًا تلو الآخر، ويعيد ترتيب نفسه عند كل واحد. الآن يفعل ذلك دفعة واحدة، فيبقى رسم التبويبات وتحريكها سريعًا حتى مع عشرات التبويبات.",
+    "تحريك التبويبات على الشريط لم يعد يوقف TZ: النافذة التي تجعل فصل التبويب فوريًا تُصنع فقط عندما تسحب التبويب للأسفل خارج الشريط.",
+    "النقر على تبويب لم يُحمَّل بعد يُظهره فورًا، والتبويبات في الخلفية تُحمَّل في فترات التوقف بين نقراتك. وآخر 10 تبويبات استخدمتها تحتفظ بذاكرتها، فيكون التنقل بينها فوريًا.",
+    "جديد: ملف perf.log في مجلد ملف TZ الشخصي يسجّل ما أبطأ TZ، حتى يمكن فحص البطء على جهازك."
   ]
 }
