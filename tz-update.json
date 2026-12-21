@@ -1,19 +1,13 @@
 {
-  "version": "0.0.14-alpha",
-  "label": "0.14 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/bdc847bde0cee445fac47bf8fccd0f453d8920c9/TZ.exe",
-  "size": 7387648,
-  "sha256": "d5bda61aba2253b0b4077d0b36031e862d5fcb6b49628b674ec9700d93602a67",
+  "version": "0.0.15-alpha",
+  "label": "0.15 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/afe9e2098db37882a2d9f482a88d96c64cec1698/TZ.exe",
+  "size": 7387136,
+  "sha256": "57b2d91a7800ed4fdeb210a16d2a77d4e8d5ba424ab1fe7b59d08d2f2449fe29",
   "notes": [
-    "YouTube videos play again. TZ was failing YouTube's ad-blocker checks (it blocked a small test file, clicked Skip by script, and removed the ads that play before a video), so YouTube refused to send the video (\"Something went wrong\"). Now the test file gets a harmless stand-in, TZ never clicks Skip or speeds ads up, and an ad that slips through is only muted.",
-    "If a YouTube video still fails, TZ steps back and plays it again from where it was: first it leaves YouTube's player data alone (ads play, muted), then it leaves YouTube alone in that tab. The step that worked is kept for 3 hours.",
-    "TZ never blocks the YouTube video itself any more: one filter-list rule would have stopped every YouTube video from mid-January.",
-    "Fewer sites notice the ad blocker: where the lists ask for it, blocked files get harmless stand-ins. A tab playing music in the background keeps its memory."
+    "Fixed: after an update (and sometimes when another app opened a link in TZ), TZ \"pressed\" the Alt key, so programs that listen for keys everywhere reacted to it, like Discord deafening or muting you. TZ now brings its windows to the front without pressing any key; when Windows doesn't allow it (you're busy in another app), TZ's taskbar button flashes instead, as with Chrome."
   ],
   "notes_ar": [
-    "فيديوهات يوتيوب تعمل مجددًا. كان TZ يفشل في فحوصات يوتيوب لمانعات الإعلانات (كان يحجب ملف اختبار صغيرًا، ويضغط «تخطي» عبر سكربت، ويحذف الإعلانات التي تظهر قبل الفيديو)، فيرفض يوتيوب إرسال الفيديو («حدث خطأ ما»). الآن يحصل ملف الاختبار على بديل غير ضار، ولا يضغط TZ أبدًا على «تخطي» ولا يسرّع الإعلانات، والإعلان الذي يفلت يُكتم صوته فقط.",
-    "إذا فشل فيديو على يوتيوب رغم ذلك، يتراجع TZ خطوة ويشغّله مجددًا من حيث توقف: أولًا يترك بيانات مشغّل يوتيوب كما هي (تظهر الإعلانات مكتومة الصوت)، ثم يترك يوتيوب تمامًا في علامة التبويب تلك. والخطوة التي نجحت تبقى لمدة 3 ساعات.",
-    "لم يعد TZ يحجب فيديو يوتيوب نفسه أبدًا: كانت قاعدة في قوائم الفلترة ستوقف كل فيديوهات يوتيوب ابتداءً من منتصف يناير.",
-    "مواقع أقل تلاحظ مانع الإعلانات: حين تطلب القوائم ذلك، تحصل الملفات المحجوبة على بدائل غير ضارة. وعلامة التبويب التي تشغّل موسيقى في الخلفية تحتفظ بذاكرتها."
+    "إصلاح: بعد التحديث (وأحيانًا عندما يفتح تطبيق آخر رابطًا في TZ) كان TZ «يضغط» زر Alt، فتتفاعل معه البرامج التي تلتقط الأزرار في كل مكان، مثل Discord الذي يكتم الصوت أو الميكروفون. الآن يُظهر TZ نوافذه في المقدمة دون الضغط على أي زر، وعندما لا يسمح Windows بذلك (لأنك تستخدم تطبيقًا آخر) يومض زر TZ في شريط المهام بدلًا من ذلك، كما في Chrome."
   ]
 }
