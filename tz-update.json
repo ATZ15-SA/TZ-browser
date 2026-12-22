@@ -1,27 +1,17 @@
 {
-  "version": "0.0.18-alpha",
-  "label": "0.18 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/5e9a7301b3433f49c65d88b0e91ee1a0428b0706/TZ.exe",
-  "size": 7520768,
-  "sha256": "c5d21b5f115499e8846f539a6eeb1474d5296fd7dae32d678b4ba74ebff27a65",
+  "version": "0.0.19-alpha",
+  "label": "0.19 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/e8b07d4c29ae4474f4ecd68eeacd26044aabb019/TZ.exe",
+  "size": 7523328,
+  "sha256": "34b62be92328d6c5d1e59d036e5e5eccc484391fb96931acaefb8457c9c88e94",
   "notes": [
-    "Important safety fixes: update as soon as you can. A hostile website could show a false address and get at a saved password.",
-    "New: a pop-up blocker. Pages can only open a window when you click; an icon in the address bar lets you allow a site.",
-    "Your passwords and bookmarks are safer: TZ keeps backups, and a damaged file on one computer no longer deletes things on your other computers through sync.",
-    "Much faster with many tabs: opening tabs no longer freezes TZ.",
-    "Smoother scrolling on busy pages.",
-    "Keyboard shortcuts work with the Arabic keyboard.",
-    "Fixed: sites with untrusted certificates say \"Not secure\", files with # in their name open, and some page titles no longer empty History and New Tab.",
-    "Fixed: some pages were listed in History by their address instead of their name."
+    "Pulling a tab out is smooth: it comes off at once as a window right under your mouse, with its page running, and follows the mouse until you let go.",
+    "Split the screen: let go of a tab at the left or right side of the screen and it fills that half.",
+    "Let go over another window's tabs, or back over its own, and the tab goes in there."
   ],
   "notes_ar": [
-    "إصلاحات أمان مهمة: حدِّث في أقرب وقت. كان بإمكان موقع خبيث إظهار عنوان مزيّف والوصول إلى كلمة مرور محفوظة.",
-    "جديد: حظر النوافذ المنبثقة. لا يمكن للصفحات فتح نافذة إلا عندما تنقر، ويظهر رمز في شريط العناوين يتيح لك السماح لموقع معيّن.",
-    "كلمات مرورك وإشاراتك المرجعية أكثر أمانًا: يحتفظ TZ بنسخ احتياطية، ولم يعد ملف تالف على كمبيوتر واحد يحذف بياناتك من أجهزتك الأخرى عبر المزامنة.",
-    "أسرع بكثير مع كثرة علامات التبويب: لم يعد فتحها يجمّد TZ.",
-    "تمرير أكثر سلاسة في الصفحات الثقيلة.",
-    "اختصارات لوحة المفاتيح تعمل مع لوحة المفاتيح العربية.",
-    "تم الإصلاح: تظهر عبارة \"غير آمن\" للمواقع ذات الشهادات غير الموثوقة، وتُفتح الملفات التي في اسمها #، ولم تعد بعض عناوين الصفحات تُفرغ السجلّ وصفحة علامة التبويب الجديدة.",
-    "تم الإصلاح: كانت بعض الصفحات تظهر في السجلّ برابطها بدلًا من اسمها."
+    "سحب علامة تبويب إلى الخارج أصبح سلسًا: تخرج فورًا كنافذة تحت مؤشر الفأرة مباشرة، وصفحتها تعمل، وتتبع المؤشر حتى تفلتها.",
+    "قسّم الشاشة: أفلت علامة التبويب عند الجانب الأيمن أو الأيسر من الشاشة لتملأ ذلك النصف.",
+    "أفلتها فوق علامات تبويب نافذة أخرى، أو فوق نافذتها نفسها، لتنضم إليها."
   ]
 }
