@@ -1,19 +1,19 @@
 {
-  "version": "0.0.16-alpha",
-  "label": "0.16 Alpha",
-  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/37480e9345fe720940af8cead0cc21a371754ea0/TZ.exe",
-  "size": 7402496,
-  "sha256": "f59e1909bbf22fbdb3da74c98288d7ec751c2d2428bc8c12f721194596497828",
+  "version": "0.0.17-alpha",
+  "label": "0.17 Alpha",
+  "url": "https://raw.githubusercontent.com/ATZ15-SA/TZ-browser/ad5f8aec3ca544030134b6878ffc11f23f280e85/TZ.exe",
+  "size": 7416832,
+  "sha256": "4cd193d7913dff2fa2111c0397db2e38eccc9811f3f98523feaf55607199a9bc",
   "notes": [
-    "Smoother with many tabs: the tab strip measured and moved its tabs one at a time, laying itself out again for each one. It now does it in one go, so drawing and sliding tabs stays quick with dozens of tabs.",
-    "Moving tabs along the strip no longer holds TZ up: the window that makes pulling a tab out instant is made only when you pull a tab down out of the strip.",
-    "Clicking a tab that hasn't loaded shows it at once, and background tabs load in the pauses between your clicks. The 10 tabs you used last keep their memory, so switching between them is instant.",
-    "New: perf.log in TZ's profile folder notes what made TZ slow, so slowness on your PC can be looked into."
+    "Fixed: with many tabs open, TZ froze for 3 to 8 seconds when you started dragging a tab, and for up to a second at a time while background tabs loaded, so switching tabs couldn't keep up. No window is made while you drag any more: a tab pulled out of the strip fades, and gets its own window where you let go (or joins the window whose tabs it's over).",
+    "Faster with many tabs: each new page waits for the page engine three times instead of six, and background tabs wait for a longer pause in what you do on PCs where making a page is slow. Keys you press count too.",
+    "A tab you click shows as the open one at once, even if TZ needs a moment for its page.",
+    "perf.log says more: what kept TZ busy, each step of making a window, and how full your PC's memory is. Time in an open menu no longer counts as slowness."
   ],
   "notes_ar": [
-    "أكثر سلاسة مع التبويبات الكثيرة: كان شريط التبويبات يقيس تبويباته ويحرّكها واحدًا تلو الآخر، ويعيد ترتيب نفسه عند كل واحد. الآن يفعل ذلك دفعة واحدة، فيبقى رسم التبويبات وتحريكها سريعًا حتى مع عشرات التبويبات.",
-    "تحريك التبويبات على الشريط لم يعد يوقف TZ: النافذة التي تجعل فصل التبويب فوريًا تُصنع فقط عندما تسحب التبويب للأسفل خارج الشريط.",
-    "النقر على تبويب لم يُحمَّل بعد يُظهره فورًا، والتبويبات في الخلفية تُحمَّل في فترات التوقف بين نقراتك. وآخر 10 تبويبات استخدمتها تحتفظ بذاكرتها، فيكون التنقل بينها فوريًا.",
-    "جديد: ملف perf.log في مجلد ملف TZ الشخصي يسجّل ما أبطأ TZ، حتى يمكن فحص البطء على جهازك."
+    "إصلاح: مع التبويبات الكثيرة كان TZ يتجمّد من 3 إلى 8 ثوانٍ عند بدء سحب تبويب، ولمدة تصل إلى ثانية كلما حُمِّلت تبويبات الخلفية، فلا يلحق التنقل بين التبويبات بنقراتك. لم تعد تُصنع أي نافذة أثناء السحب: التبويب الذي تسحبه خارج الشريط يبهت، ويحصل على نافذته الخاصة حيث تفلته (أو ينضم إلى النافذة التي تفلته فوق تبويباتها).",
+    "أسرع مع التبويبات الكثيرة: كل صفحة جديدة تنتظر محرك الصفحات ثلاث مرات بدلًا من ست، وتبويبات الخلفية تنتظر توقفًا أطول في نشاطك على الأجهزة التي يكون فيها صنع الصفحة بطيئًا. والأزرار التي تضغطها تُحسب أيضًا.",
+    "التبويب الذي تنقر عليه يظهر كالتبويب المفتوح فورًا، حتى لو احتاج TZ لحظة لصفحته.",
+    "ملف perf.log يذكر تفاصيل أكثر: ما الذي أشغل TZ، وكل خطوة في صنع نافذة، ومدى امتلاء ذاكرة جهازك. والوقت الذي تكون فيه قائمة مفتوحة لم يعد يُحسب بطئًا."
   ]
 }
